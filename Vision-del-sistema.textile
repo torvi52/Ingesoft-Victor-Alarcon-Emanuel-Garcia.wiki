@@ -1,8 +1,10 @@
 VISIÓN CITY PARKING
 
-SITUACIÓN ACTUAL Y SISTEMA PROPUESTO
+SITUACIÓN ACTUAL 
+La necesidad de ubicar un lugar donde parquear, se refleja en la cantidad de medios de transporte que utilizan los ciudadanos, los cuales requieren un espacio para parquear que se acomode a sus necesidades. Si se habla de la zona centro de la ciudad, se ven mayores dificultades que en otros sectores, esto ocurre debido a que los conductores no tienen opción de identificar fácilmente alternativas de parqueo, lo cual genera congestiones considerables, perdiendo tiempo en la ubicación de un lugar disponible con la posibilidad de obtener mejores tarifas y espacios.
 
-Nuestro sistema ofrece seguridad a los diferentes asociados y usuarios; a su vez esto ayudará a encontrar de manera rápida y efectiva el estacionamiento más cercano a la posición del conductor, esto con la finalidad de dar a conocer nuestro producto y estar constantemente alcanzando una expansión geográfica en diferentes ciudades del país.
+SISTEMA PROPUESTO
+Nuestro sistema ofrece seguridad a los diferentes asociados y usuarios; a su vez esto ayudará a encontrar de manera rápida y efectiva el estacionamiento más cercano a la posición del conductor, esto con la finalidad de dar a conocer nuestro producto y estar constantemente alcanzando una expansión geográfica en diferentes ciudades del país. Al permitir ubicar un lugar en donde parquear, se contribuirá a que los usuarios tengan la cultura de no dejar sus vehículos en sitios prohibidos. 
 
 
 OBJETIVOS Y CARACTERÍSTICAS
@@ -14,7 +16,7 @@ Objetivos
 Construir un modelo de la aplicación que sea de fácil uso para los usuarios de la ciudad de Pereira. 
 Facilitar la vida frente al volante de los usuarios registrados.
 Aumentar la lista de socios para nuestro programa.
-establecer relaciones de negocios con  aplicaciones con diferentes aplicaciones de servico de mapeo.
+establecer relaciones de negocios con  aplicaciones con diferentes aplicaciones de servicio de mapeo.
 
 
 Características

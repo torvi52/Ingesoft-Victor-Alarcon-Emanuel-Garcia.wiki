@@ -21,11 +21,14 @@ Aumentar la lista de socios para nuestro programa.
 establecer relaciones de negocios con  aplicaciones con diferentes aplicaciones de servicio de mapeo.
 
 
-Características
+CARACTERISTICAS
 Encuentra información local y cercana a tu posición.
 Listado de resultados en mapas con información de distancia y tiempo. 
 Sistema de Realidad Aumentada.
 Historial de búsqueda desde tu dispositivo móvil. 
+
+LIMITES Y RESTRICIONES
+Usuario Conductor acepta todos los Términos y Condiciones establecidos en el presente documento, antes de utilizar la Aplicación Cityparking , así como cualquier actualización futura de dicha aplicación y/o de las presentes políticas. De igual modo, el Usuario Conductor acepta las políticas complementarias y/o específicas vigentes que pudieren existir para servicios específicos, así como las actualizaciones de las mismas, en el momento que ello ocurriere. En el caso que el Usuario Conductor no esté de acuerdo con los Términos y Condiciones siguientes, deberá abstenerse de utilizar esta aplicación y sus actualizaciones, toda vez que la utilización de la Aplicación Beat implica manifestación de conformidad del Usuario con todos los Términos y Condiciones. En caso el Usuario Conductor continúe utilizando la Aplicación Beat, se entenderá que las ha aceptado completamente.
 
 INTERESADOS
 
@@ -37,5 +40,7 @@ REGLAS DEL NEGOCIO
 Valores
 Vocación de servicio, Compromiso, Integridad.
  
+GLOSARIO
+Inrix :es una empresa privada con sede en Kirkland, Washington, EE. UU. Proporciona datos y análisis basados ​​en la ubicación, como tráfico y estacionamiento, a fabricantes de automóviles, ciudades y autoridades viales de todo el mundo, y en aplicaciones de navegación paso a paso como Google Waze. 
 
-
+SocialDrive: es la comunidad de conductores más grande de España donde se comparte información sobre el tráfico a tiempo real. Los radares, controles, alertas y helicópteros de tu zona en una sola App.

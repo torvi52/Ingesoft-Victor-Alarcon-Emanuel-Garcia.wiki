@@ -15,11 +15,11 @@ Objetivo general
 Crear una aplicación que permita conectar a los diferentes dueños de parqueaderos con los conductores de vehículos, con la finalidad de localizar un lugar donde poder estacionar su vehículo.
 
 Objetivos
-# OB1--Construir un modelo de la aplicación que sea de fácil uso para los usuarios. 
-# OB2--Diseñar un sistema de gestión de zonas de parqueo disponibles usando las tecnologías para brindar una mayor comodidad a los usuarios al momento de parquear sus vehículos.  
-# OB3--Desarrollar una aplicación que permita a cualquier persona ofertar su parqueadero y a los dueños de vehículos encontrar varias alternativas al momento de realizar la búsqueda y reserva de parqueadero en la ciudad.
-# OB4--establecer relaciones de negocios con  aplicaciones con diferentes aplicaciones de servicio de mapeo.
-# OB5--Diseñar un sistema que permita conocer el estado de cada espacio dentro del parqueadero.
+ OB1--Construir un modelo de la aplicación que sea de fácil uso para los usuarios. 
+ OB2--Diseñar un sistema de gestión de zonas de parqueo disponibles usando las tecnologías para brindar una mayor comodidad a los usuarios al momento de parquear sus vehículos.  
+ OB3--Desarrollar una aplicación que permita a cualquier persona ofertar su parqueadero y a los dueños de vehículos encontrar varias alternativas al momento de realizar la búsqueda y reserva de parqueadero en la ciudad.
+ OB4--establecer relaciones de negocios con  aplicaciones con diferentes aplicaciones de servicio de mapeo.
+ OB5--Diseñar un sistema que permita conocer el estado de cada espacio dentro del parqueadero.
 
 
 Interesados--(Actores)
@@ -40,21 +40,21 @@ Usuario administrador: Es el encargado de realizar mantenimiento y mejoras de
 la aplicación, tiene acceso a todas las funciones.
 
 CARACTERISTICAS
-# CR1--Encuentra información local y cercana a tu posición.
-# CR2--Listado de resultados en mapas con información de distancia y tiempo. 
-# CR3--Sistema de Realidad Aumentada.
-# CR4--Historial de búsqueda desde tu dispositivo móvil. 
+ CR1--Encuentra información local y cercana a tu posición.
+ CR2--Listado de resultados en mapas con información de distancia y tiempo. 
+ CR3--Sistema de Realidad Aumentada.
+ CR4--Historial de búsqueda desde tu dispositivo móvil. 
 
 
  RESTRICIONES
 
-# R1--El usuario conductor no podrá distribuir, arrendar, otorgar licencias, ceder ni transferir sus derechos de uso de la Aplicación, ni autorizar su copia total o parcial en el equipo de otro usuario. Asimismo, bajo ningún motivo pondrá la Aplicación a disposición de otras personas, ni en un servidor host, oficina de servicio o similar, ni a través de Internet o de cualquier otro modo.
+ R1--El usuario conductor no podrá distribuir, arrendar, otorgar licencias, ceder ni transferir sus derechos de uso de la Aplicación, ni autorizar su copia total o parcial en el equipo de otro usuario. Asimismo, bajo ningún motivo pondrá la Aplicación a disposición de otras personas, ni en un servidor host, oficina de servicio o similar, ni a través de Internet o de cualquier otro modo.
 
-# R2--El Usuario Conductor no podrá utilizar la Aplicación en un teléfono celular, móvil o tableta distinta al dispositivo en el que inicialmente descargó la Aplicación. En caso de cambio o extravío, el Usuario Conductor deberá notificarlo para cambiar su registro y autorizar otra descarga de la Aplicación.
+ R2--El Usuario Conductor no podrá utilizar la Aplicación en un teléfono celular, móvil o tableta distinta al dispositivo en el que inicialmente descargó la Aplicación. En caso de cambio o extravío, el Usuario Conductor deberá notificarlo para cambiar su registro y autorizar otra descarga de la Aplicación.
 
-# R3--Usuario Conductor acepta todos los Términos y Condiciones establecidos en el presente documento, antes de utilizar la Aplicación Cityparking , así como cualquier actualización futura de dicha aplicación y/o de las presentes políticas. De igual modo, el Usuario Conductor acepta las políticas complementarias y/o específicas vigentes que pudieren existir para servicios específicos, así como las actualizaciones de las mismas, en el momento que ello ocurriere. En el caso que el Usuario Conductor no esté de acuerdo con los Términos y Condiciones siguientes, deberá abstenerse de utilizar esta aplicación y sus actualizaciones.
+ R3--Usuario Conductor acepta todos los Términos y Condiciones establecidos en el presente documento, antes de utilizar la Aplicación Cityparking , así como cualquier actualización futura de dicha aplicación y/o de las presentes políticas. De igual modo, el Usuario Conductor acepta las políticas complementarias y/o específicas vigentes que pudieren existir para servicios específicos, así como las actualizaciones de las mismas, en el momento que ello ocurriere. En el caso que el Usuario Conductor no esté de acuerdo con los Términos y Condiciones siguientes, deberá abstenerse de utilizar esta aplicación y sus actualizaciones.
 
-# R4-- El Usuario dueño del parqueadero se obliga a respetar, velar y proteger los datos personales de los Usuarios Solicitantes  que acepten los servicios, por lo que se compromete a utilizar dicha información única y exclusivamente para contactarlos con la finalidad de concretar el servicio de transporte.
+ R4-- El Usuario dueño del parqueadero se obliga a respetar, velar y proteger los datos personales de los Usuarios Solicitantes  que acepten los servicios, por lo que se compromete a utilizar dicha información única y exclusivamente para contactarlos con la finalidad de concretar el servicio de transporte.
 
 R5--No se podrán registrar desde un mismo número telefónico más de un Usuario Conductor /o Parqueadero.
 

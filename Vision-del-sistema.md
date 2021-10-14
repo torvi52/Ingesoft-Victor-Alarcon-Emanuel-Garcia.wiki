@@ -24,13 +24,20 @@ Objetivos
 
 Interesados--(Actores)
 
-Dueños de parqueaderos: es responsable de realizar el registro de los
+Dueños de parqueaderos:
+
+muchas personas tienen sus parqueaderos sin hacer uso de ellos, perdiéndose la posibilidad de obtener ingresos por
+el alquiler de estos a otros usuarios que los necesitan. Es responsable de realizar el registro de los
 parqueaderos que desea ofertar en la aplicación, asignar las tarifas de cada
 parqueadero y mantener actualizada la información de interés del parqueadero
 dentro de la aplicación. Adicionalmente confirmar al usuario la reserva del espacio
 solicitado y separar el espacio por el espacio de tiempo pactado.
 
-Dueños de vehículos: Es responsable de realizar el registro en la aplicación de
+Dueños de vehículos: 
+
+Es necesario solucionar la dificultad que tienen los usuarios de motos y automóviles al
+momento de parquear su vehículo en un lugar cercano a su destino.
+Es responsabilidad del usuario de realizar el registro en la aplicación de
 los vehículos que posee, para a partir de este registro tomar los datos para la
 reserva. Debe registrarse como usuario dentro de la aplicación para obtener una
 cuenta dentro de la misma. Es responsable de realizar la búsqueda de los parqueaderos, solicitar la reserva y
@@ -48,6 +55,11 @@ CARACTERISTICAS
  CR3--Sistema de Realidad Aumentada.
 
  CR4--Historial de búsqueda desde tu dispositivo móvil. 
+
+ CR5--La aplicación le permitirá a cualquier persona registrar su parqueadero y alquilarlo
+
+ CR6--El Usuario podrá realizar la búsqueda, reserva y pago (simulado en esta fase) dentro de la aplicación,
+funcionando como un símil de Uber para parqueaderos.
 
 
  RESTRICIONES
@@ -75,6 +87,8 @@ Google maps, Uber, Indrive, Waze, Negocios de pequeños, SocialDrive, Inrix, Con
 
 REGLAS DEL NEGOCIO
 
+
+
 Valores
 
 Responsabilidad: Es cuando se tiene que cumplir con las funciones encargadas.
@@ -85,6 +99,22 @@ Respeto, permite que el hombre pueda reconocer, aceptar, apreciar y valorar las 
 del prójimo y sus derechos.
  
 GLOSARIO
-Inrix :es una empresa privada con sede en Kirkland, Washington, EE. UU. Proporciona datos y análisis basados ​​en la ubicación, como tráfico y estacionamiento, a fabricantes de automóviles, ciudades y autoridades viales de todo el mundo, y en aplicaciones de navegación paso a paso como Google Waze. 
+
+GPS2: (Global Positioning System). Es un sistema de radionavegación basado en
+satélites desarrollado por el Departamento de Defensa de Estados Unidos de América
+que permite a cualquier usuario saber su localización, velocidad y altura, las 24 horas del
+día, bajo cualquier condición atmosférica y en cualquier punto del globo terrestre
+
+TICS3
+: (Tecnologías de Información y Comunicaciones), se refiere a un grupo diverso de
+prácticas, conocimientos y herramientas, vinculados con el consumo y la transmisión de
+la información y desarrollados a partir del cambio tecnológico vertiginoso que ha
+experimentado la humanidad en las últimas décadas, sobre todo a raíz de la aparición
+de Internet.
+
+INTERNET DE LA COSAS (IoT): Se denomina así al concepto que define la red global
+de información y comunicación en donde todos los objetos que nos rodean,
+independientemente de su naturaleza, tamaño y geometría, se encuentran identificados
+y conectados permanentemente a Internet (Rodríguez et al., 2000).
 
 SocialDrive: es la comunidad de conductores más grande de España donde se comparte información sobre el tráfico a tiempo real. Los radares, controles, alertas y helicópteros de tu zona en una sola App.

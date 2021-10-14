@@ -72,7 +72,12 @@ Google maps, Uber, Indrive, Waze, Negocios de pequeños, SocialDrive, Inrix, Con
 REGLAS DEL NEGOCIO
 
 Valores
-Vocación de servicio, Compromiso, Integridad.
+Responsabilidad: Es cuando se tiene que cumplir con las funciones encargadas.
+
+Honestidad, es el que indica la sinceridad y transparencia en los actos de las personas.
+
+Respeto, permite que el hombre pueda reconocer, aceptar, apreciar y valorar las cualidades
+del prójimo y sus derechos.
  
 GLOSARIO
 Inrix :es una empresa privada con sede en Kirkland, Washington, EE. UU. Proporciona datos y análisis basados ​​en la ubicación, como tráfico y estacionamiento, a fabricantes de automóviles, ciudades y autoridades viales de todo el mundo, y en aplicaciones de navegación paso a paso como Google Waze. 

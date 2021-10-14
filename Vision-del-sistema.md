@@ -72,6 +72,7 @@ Google maps, Uber, Indrive, Waze, Negocios de pequeños, SocialDrive, Inrix, Con
 REGLAS DEL NEGOCIO
 
 Valores
+
 Responsabilidad: Es cuando se tiene que cumplir con las funciones encargadas.
 
 Honestidad, es el que indica la sinceridad y transparencia en los actos de las personas.

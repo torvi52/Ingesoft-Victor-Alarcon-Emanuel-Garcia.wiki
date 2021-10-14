@@ -80,7 +80,7 @@ L1--La Aplicación requiere estar conectada a Internet para su funcionamiento. A
 
 L2-- La Aplicación puede facilitarle el acceso a sitios web y servicios mantenidos por terceros. El uso que haga el Usuario Conductor de un servicio en línea ofrecido por terceros está sujeto exclusivamente a los términos y condiciones correspondientes a dicho servicio. Al respecto, CityParking podrá, en cualquier momento y por cualquier razón, sin necesidad de previo aviso, modificar o inhabilitar el acceso a cualquier sitio web y servicios en línea ofrecidos por terceros.
 
-INTERESADOS
+INTERESADOS (terceros)
 
 Google maps, Uber, Indrive, Waze, Negocios de pequeños, SocialDrive, Inrix, Conductores en general.
 

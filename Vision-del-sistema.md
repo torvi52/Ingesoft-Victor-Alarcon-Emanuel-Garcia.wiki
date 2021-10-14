@@ -40,9 +40,13 @@ Usuario administrador: Es el encargado de realizar mantenimiento y mejoras de
 la aplicación, tiene acceso a todas las funciones.
 
 CARACTERISTICAS
+
  CR1--Encuentra información local y cercana a tu posición.
+
  CR2--Listado de resultados en mapas con información de distancia y tiempo. 
+
  CR3--Sistema de Realidad Aumentada.
+
  CR4--Historial de búsqueda desde tu dispositivo móvil. 
 
 

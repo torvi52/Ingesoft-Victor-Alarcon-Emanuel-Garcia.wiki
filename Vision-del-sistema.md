@@ -17,7 +17,8 @@ Crear una aplicación que permita conectar a los diferentes dueños de parqueade
 Objetivos
  OB1--Construir un modelo de la aplicación que sea de fácil uso para los usuarios. 
  OB2--Diseñar un sistema de gestión de zonas de parqueo disponibles usando las tecnologías para brindar una mayor comodidad a los usuarios al momento de parquear sus vehículos.  
- OB3--Desarrollar una aplicación que permita a cualquier persona ofertar su parqueadero y a los dueños de vehículos encontrar varias alternativas al momento de realizar la búsqueda y reserva de parqueadero en la ciudad.
+ OB3--Desarrollar una aplicación que permita a cualquier persona ofertar su parqueadero y a los dueños de vehículos encontrar varias alternativas al 
+ momento de realizar la búsqueda y reserva de parqueadero en la ciudad.
  OB4--establecer relaciones de negocios con  aplicaciones con diferentes aplicaciones de servicio de mapeo.
  OB5--Diseñar un sistema que permita conocer el estado de cada espacio dentro del parqueadero.
 
@@ -72,13 +73,17 @@ funcionando como un símil de Uber para parqueaderos.
 
  R4-- El Usuario dueño del parqueadero se obliga a respetar, velar y proteger los datos personales de los Usuarios Solicitantes  que acepten los servicios, por lo que se compromete a utilizar dicha información única y exclusivamente para contactarlos con la finalidad de concretar el servicio de transporte.
 
-R5--No se podrán registrar desde un mismo número telefónico más de un Usuario Conductor /o Parqueadero.
+ R5--No se podrán registrar desde un mismo número telefónico más de un Usuario Conductor /o Parqueadero.
+
+ R6--No se debe dejar ningún elemento sobre la motocicleta: casco, guantes, chalecos, impermeables, maletas, etc.
 
 LIMITES 
 
 L1--La Aplicación requiere estar conectada a Internet para su funcionamiento. Asimismo, es capaz de hacer que su equipo (teléfono celular, móvil o tableta) se conecte automáticamente a Internet para notificar a la Aplicación que se ha instalado correctamente y que se encuentra habilitada para utilizar sus funciones así como recibir solicitudes de servicios de Usuarios Solicitantes. De igual modo, requiere contar con la función de GPS activada.
 
 L2-- La Aplicación puede facilitarle el acceso a sitios web y servicios mantenidos por terceros. El uso que haga el Usuario Conductor de un servicio en línea ofrecido por terceros está sujeto exclusivamente a los términos y condiciones correspondientes a dicho servicio. Al respecto, CityParking podrá, en cualquier momento y por cualquier razón, sin necesidad de previo aviso, modificar o inhabilitar el acceso a cualquier sitio web y servicios en línea ofrecidos por terceros.
+
+L3--El aplicativo será generada para dispositivos Android.
 
 INTERESADOS (terceros)
 

@@ -1,4 +1,6 @@
-# R1 Notificaciones
+# REQUISITOS FUNCIONALES
+
+### R1 Notificaciones
 
 Descripción del Requisito: 
 El sistema enviará un correo

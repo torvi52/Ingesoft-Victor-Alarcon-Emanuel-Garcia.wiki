@@ -1,3 +1,3 @@
 ### Buscar parqueadero
 
-![](Buscar parqueadero.jpg)
+![](https://github.com/torvi52/Ingesoft-Victor-Alarcon-Emanuel-Garcia/blob/main/Buscar%20parqueadero.jpg?raw=true)

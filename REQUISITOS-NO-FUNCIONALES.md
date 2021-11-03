@@ -35,10 +35,12 @@ operativo que utilice o el tipo de dispositivo que se esté operando.
 ➢ Exactitud. La exactitud (Longitud y latitud) del sistema tiene que ser muy alta ya
 que no es permisible que se dé información errónea a los usuarios. 
 
-➢ El sistemas debe dar respuesta en un tiempo estimado de dos segundos despues de que un vehiculo se encuentre en la entrada o salida
+➢ El sistemas debe dar respuesta en un tiempo estimado de dos segundos después de que un vehículo se encuentre en la entrada o salida
 
-➢ El sistema debe alertar un caso de al funcionamiento
+➢ El sistema debe alertar un caso de al funcionamiento.
 
-➢ El sistema debe funcionar en cualquier sistema operativo
+➢ El sistema debe funcionar en cualquier sistema operativo.
 
-➢ El sistema debe ser capaz  de desplegarse en diferentes dispositivos
+➢ El sistema debe ser capaz de desplegarse en diferentes dispositivos.
+
+➢ El sistema debe ser capaz de soportar 100 usuarios simultáneamente en la plataforma.

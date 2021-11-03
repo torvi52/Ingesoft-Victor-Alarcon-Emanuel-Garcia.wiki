@@ -1,1 +1,0 @@
-![](https://github.com/torvi52/Ingesoft-Victor-Alarcon-Emanuel-Garcia/blob/main/Registar%20parqueadero.jpg?raw=true)

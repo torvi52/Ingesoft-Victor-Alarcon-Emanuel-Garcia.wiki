@@ -1,0 +1,1 @@
+### describir la arquitectura del sistema se realizó un diagrama de bloques

@@ -33,6 +33,4 @@ que no es permisible que se dé información errónea a los usuarios.
 
 ➢ El sistema debe alertar un caso de al funcionamiento.
 
-➢ El sistema debe ser capaz de desplegarse en diferentes dispositivos.
-
 ➢ El sistema debe ser capaz de soportar 100 usuarios simultáneamente en la plataforma.

@@ -26,20 +26,12 @@ El costo total de la web sería el producido por el alojamiento en un hosting, p
 que se podría financiar con publicidad o bien tal como se ha decidido, buscando
 un hosting gratuito.
 
-
-➢ Interoperabilidad. Al tratarse de una aplicación web con Responsive Design
-puede ser usada por cualquier tipo de usuario, independientemente del sistema
-operativo que utilice o el tipo de dispositivo que se esté operando.
-
-
 ➢ Exactitud. La exactitud (Longitud y latitud) del sistema tiene que ser muy alta ya
 que no es permisible que se dé información errónea a los usuarios. 
 
 ➢ El sistemas debe dar respuesta en un tiempo estimado de dos segundos después de que un vehículo se encuentre en la entrada o salida
 
 ➢ El sistema debe alertar un caso de al funcionamiento.
-
-➢ El sistema debe funcionar en cualquier sistema operativo.
 
 ➢ El sistema debe ser capaz de desplegarse en diferentes dispositivos.
 
